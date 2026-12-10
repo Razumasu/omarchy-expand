@@ -14,5 +14,5 @@ evdev = "0.13.2"
 nix = { version = "0.29", features = ["inotify"] }
 ratatui = { version = "0.30.2", default-features = false, features = ["crossterm", "layout-cache"] }
 serde = { version = "1.0.229", features = ["derive"] }
-serde_json = "1.0.154"
+serde_json = "1.0.157"
 xkbcommon-dl = "0.4.2"
